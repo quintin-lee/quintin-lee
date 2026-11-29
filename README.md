@@ -115,7 +115,8 @@
 
 <!--START_SECTION:activity-->
 - 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-11-27)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-11-26)
+- 🚀 Pushed to [quintin-lee/dotfiles](https://github.com/quintin-lee/dotfiles) (2026-11-27)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-11-27)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -139,7 +140,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> The best error message is the one that never shows up. — Thomas Fuchs
+> Simplicity is the soul of efficiency. — Austin Freeman
 <!--✍️QUOTE-END-->
 </div>
 </details>
