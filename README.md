@@ -114,9 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-11-28)
 - 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-11-27)
+- 🚀 Pushed to [quintin-lee/SnapSCAD](https://github.com/quintin-lee/SnapSCAD) (2026-11-27)
+- 🚀 Pushed to [quintin-lee/mcpkit-c](https://github.com/quintin-lee/mcpkit-c) (2026-11-27)
 - 🚀 Pushed to [quintin-lee/dotfiles](https://github.com/quintin-lee/dotfiles) (2026-11-27)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-11-27)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -140,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Simplicity is the soul of efficiency. — Austin Freeman
+> Software is a great combination between artistry and engineering. — Bill Gates
 <!--✍️QUOTE-END-->
 </div>
 </details>
