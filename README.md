@@ -114,11 +114,9 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-11-28)
-- 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-11-27)
-- 🚀 Pushed to [quintin-lee/SnapSCAD](https://github.com/quintin-lee/SnapSCAD) (2026-11-27)
-- 🚀 Pushed to [quintin-lee/mcpkit-c](https://github.com/quintin-lee/mcpkit-c) (2026-11-27)
-- 🚀 Pushed to [quintin-lee/dotfiles](https://github.com/quintin-lee/dotfiles) (2026-11-27)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-01)
+- 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-11-30)
+- 🚀 Pushed to [quintin-lee/dotfiles](https://github.com/quintin-lee/dotfiles) (2026-12-01)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +140,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Software is a great combination between artistry and engineering. — Bill Gates
+> Talk is cheap. Show me the code. — Linus Torvalds
 <!--✍️QUOTE-END-->
 </div>
 </details>
