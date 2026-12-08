@@ -99,13 +99,13 @@
 ## 📂 Featured Projects
 
 <!-- START_SECTION:projects -->
+- [ssh-manager](https://github.com/quintin-lee/ssh-manager): 基于 expect 工具实现 SSH 自动登录服务器，管理服务器 SSH 连接。 支持密码认证和密钥认证等多种方式，提供了交互式的终端界面。
 - [cmod](https://github.com/quintin-lee/cmod): C Language Model Adapter SDK — unified sync/streaming chat client for OpenAI-compatible LLM endpoints.
 - [sso](https://github.com/quintin-lee/sso): No description
 - [SnapSCAD](https://github.com/quintin-lee/SnapSCAD): Turn photos into parametric OpenSCAD 3D models in a snap. Visual Reverse Engineering & AI CAD Agent.
 - [shell-json](https://github.com/quintin-lee/shell-json): No description
 - [rivus-agent](https://github.com/quintin-lee/rivus-agent): A lightweight, durable, and extensible AI Agent runtime powered by Go and Eino ADK.
 - [openscad-treesitter.nvim](https://github.com/quintin-lee/openscad-treesitter.nvim): No description
-- [mcpkit-c](https://github.com/quintin-lee/mcpkit-c): mcpkit-c is a modular C23 SDK and runtime for building MCP servers, clients, and interactive MCP Apps.
 <!-- END_SECTION:projects -->
 
 <details>
@@ -114,10 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- ✨ Created branch in [quintin-lee/cmod](https://github.com/quintin-lee/cmod) (2026-12-06)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-05)
+- 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-12-06)
 - 🚀 Pushed to [quintin-lee/cmod](https://github.com/quintin-lee/cmod) (2026-12-06)
-- 🚀 Pushed to [quintin-lee/csilk](https://github.com/quintin-lee/csilk) (2026-12-05)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-07)
+- 🚀 Pushed to [quintin-lee/mcpkit-c](https://github.com/quintin-lee/mcpkit-c) (2026-12-07)
+- ✨ Created branch in [quintin-lee/cmod](https://github.com/quintin-lee/cmod) (2026-12-06)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
