@@ -99,7 +99,7 @@
 ## 📂 Featured Projects
 
 <!-- START_SECTION:projects -->
-- [ssh-manager](https://github.com/quintin-lee/ssh-manager): 基于 expect 工具实现 SSH 自动登录服务器，管理服务器 SSH 连接。 支持密码认证和密钥认证等多种方式，提供了交互式的终端界面。
+- [ssh-manager](https://github.com/quintin-lee/ssh-manager): Interactive SSH connection manager written in pure Rust (russh + ratatui). TUI interface, jump hosts, multi-tab terminals, split panes, SFTP, port forwarding, and async TCP probing — single binary, zero external runtime dependencies.
 - [sso](https://github.com/quintin-lee/sso): No description
 - [SnapSCAD](https://github.com/quintin-lee/SnapSCAD): Turn photos into parametric OpenSCAD 3D models in a snap. Visual Reverse Engineering & AI CAD Agent.
 - [shell-json](https://github.com/quintin-lee/shell-json): No description
@@ -114,11 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+- 🔀 Opened PR in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-12)
 - 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-11)
+- ✨ Created branch in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-11)
 - 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-11)
-- 🚀 Pushed to [csilk-dev/csilk-ai](https://github.com/csilk-dev/csilk-ai) (2026-12-10)
 - 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-11)
-- ⭐ Starred [apilots/talos](https://github.com/apilots/talos) (2026-12-11)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
+> Talk is cheap. Show me the code. — Linus Torvalds
 <!--✍️QUOTE-END-->
 </div>
 </details>
