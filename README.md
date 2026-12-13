@@ -99,13 +99,13 @@
 ## 📂 Featured Projects
 
 <!-- START_SECTION:projects -->
+- [egui](https://github.com/quintin-lee/egui): Cross-platform, CSS-styled GUI core in C11 for embedded MCUs and PC desktops
 - [ssh-manager](https://github.com/quintin-lee/ssh-manager): Interactive SSH connection manager written in pure Rust (russh + ratatui). TUI interface, jump hosts, multi-tab terminals, split panes, SFTP, port forwarding, and async TCP probing — single binary, zero external runtime dependencies.
 - [sso](https://github.com/quintin-lee/sso): No description
 - [SnapSCAD](https://github.com/quintin-lee/SnapSCAD): Turn photos into parametric OpenSCAD 3D models in a snap. Visual Reverse Engineering & AI CAD Agent.
 - [shell-json](https://github.com/quintin-lee/shell-json): No description
 - [rivus-agent](https://github.com/quintin-lee/rivus-agent): A lightweight, durable, and extensible AI Agent runtime powered by Go and Eino ADK.
 - [openscad-treesitter.nvim](https://github.com/quintin-lee/openscad-treesitter.nvim): No description
-- [mcpkit-c](https://github.com/quintin-lee/mcpkit-c): mcpkit-c is a modular C23 SDK and runtime for building MCP servers, clients, and interactive MCP Apps.
 <!-- END_SECTION:projects -->
 
 <details>
@@ -114,10 +114,10 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔀 Opened PR in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-12)
-- 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-11)
-- ✨ Created branch in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-11)
-- 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-11)
+- 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-13)
+- 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-12)
+- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-12)
+- 🔀 Merged PR in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-13)
 - 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-11)
 <!--END_SECTION:activity-->
 
