@@ -114,11 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-13)
-- 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-12)
-- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-12)
-- 🔀 Merged PR in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-13)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-11)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-14)
+- 🚀 Pushed to [quintin-lee/egui](https://github.com/quintin-lee/egui) (2026-12-14)
+- 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-14)
+- ✨ Created branch in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-13)
+- 🔀 Merged PR in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-14)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Talk is cheap. Show me the code. — Linus Torvalds
+> Software is a great combination between artistry and engineering. — Bill Gates
 <!--✍️QUOTE-END-->
 </div>
 </details>
