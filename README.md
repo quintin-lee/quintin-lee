@@ -99,13 +99,13 @@
 ## 📂 Featured Projects
 
 <!-- START_SECTION:projects -->
+- [pulse](https://github.com/quintin-lee/pulse): No description
 - [egui](https://github.com/quintin-lee/egui): Cross-platform, CSS-styled GUI core in C11 for embedded MCUs and PC desktops
 - [ssh-manager](https://github.com/quintin-lee/ssh-manager): Interactive SSH connection manager written in pure Rust (russh + ratatui). TUI interface, jump hosts, multi-tab terminals, split panes, SFTP, port forwarding, and async TCP probing — single binary, zero external runtime dependencies.
 - [sso](https://github.com/quintin-lee/sso): No description
 - [SnapSCAD](https://github.com/quintin-lee/SnapSCAD): Turn photos into parametric OpenSCAD 3D models in a snap. Visual Reverse Engineering & AI CAD Agent.
 - [shell-json](https://github.com/quintin-lee/shell-json): No description
 - [rivus-agent](https://github.com/quintin-lee/rivus-agent): A lightweight, durable, and extensible AI Agent runtime powered by Go and Eino ADK.
-- [openscad-treesitter.nvim](https://github.com/quintin-lee/openscad-treesitter.nvim): No description
 <!-- END_SECTION:projects -->
 
 <details>
@@ -114,11 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-16)
 - 🚀 Pushed to [quintin-lee/egui](https://github.com/quintin-lee/egui) (2026-12-17)
-- 🚀 Pushed to [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-15)
-- 🚀 Pushed to [csilk-dev/csilk](https://github.com/csilk-dev/csilk) (2026-12-15)
-- ✨ Created branch in [quintin-lee/CORM](https://github.com/quintin-lee/CORM) (2026-12-15)
+- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-17)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-16)
+- 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-17)
+- ✨ Created branch in [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-17)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> The most dangerous phrase in the language is: we've always done it this way. — Grace Hopper
+> In C, it is easy to shoot yourself in the foot. In C++, it's harder, but when you do, you blow your whole leg off. — Bjarne Stroustrup
 <!--✍️QUOTE-END-->
 </div>
 </details>
