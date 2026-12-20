@@ -99,13 +99,13 @@
 ## 📂 Featured Projects
 
 <!-- START_SECTION:projects -->
-- [pulse](https://github.com/quintin-lee/pulse): No description
+- [GrainRTOS](https://github.com/quintin-lee/GrainRTOS): Lightweight preemptive RTOS for 8051 microcontrollers with a portable HAL (8051/STM32/host), priority scheduling, IPC (queues, event groups, semaphores, priority-inheritance mutexes), software timers, dynamic memory, and ~6 KB Flash footprint.
+- [pulse](https://github.com/quintin-lee/pulse): Cycle-accurate, zero-dependency Rust multi-arch MCU simulator (8051/STC, STM32 Cortex-M0/M3/M4F, ESP32-C3 RV32IMC) with  QEMU bridge for ESP32/S3, 2D/3D virtual boards, visual board builder, ELF/DWARF debugging, GDB RSP server, and Web/Tauri  desktop UI.
 - [egui](https://github.com/quintin-lee/egui): Cross-platform, CSS-styled GUI core in C11 for embedded MCUs and PC desktops
 - [ssh-manager](https://github.com/quintin-lee/ssh-manager): Interactive SSH connection manager written in pure Rust (russh + ratatui). TUI interface, jump hosts, multi-tab terminals, split panes, SFTP, port forwarding, and async TCP probing — single binary, zero external runtime dependencies.
 - [sso](https://github.com/quintin-lee/sso): No description
 - [SnapSCAD](https://github.com/quintin-lee/SnapSCAD): Turn photos into parametric OpenSCAD 3D models in a snap. Visual Reverse Engineering & AI CAD Agent.
 - [shell-json](https://github.com/quintin-lee/shell-json): No description
-- [rivus-agent](https://github.com/quintin-lee/rivus-agent): A lightweight, durable, and extensible AI Agent runtime powered by Go and Eino ADK.
 <!-- END_SECTION:projects -->
 
 <details>
@@ -114,11 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-18)
 - 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-18)
+- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-19)
+- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-18)
 - 🚀 Pushed to [quintin-lee/ssh-manager](https://github.com/quintin-lee/ssh-manager) (2026-12-18)
 - 🚀 Pushed to [quintin-lee/egui](https://github.com/quintin-lee/egui) (2026-12-17)
-- ✨ Created branch in [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-17)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Debugging is twice as hard as writing the code in the first place. — Brian Kernighan
+> Measuring programming progress by lines of code is like measuring aircraft building progress by weight. — Bill Gates
 <!--✍️QUOTE-END-->
 </div>
 </details>
