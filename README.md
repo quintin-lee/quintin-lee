@@ -114,9 +114,11 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-19)
-- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-20)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-18)
+- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-22)
+- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-20)
+- 🚀 Pushed to [quintin-lee/GrainRTOS](https://github.com/quintin-lee/GrainRTOS) (2026-12-20)
+- 🔀 Merged PR in [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-21)
+- 🚀 Pushed to [quintin-lee/MiniRTOS-](https://github.com/quintin-lee/MiniRTOS-) (2026-12-20)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -140,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> First, solve the problem. Then, write the code. — John Johnson
+> Talk is cheap. Show me the code. — Linus Torvalds
 <!--✍️QUOTE-END-->
 </div>
 </details>
