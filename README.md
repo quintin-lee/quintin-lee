@@ -114,11 +114,9 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-22)
+- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-23)
 - 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-22)
 - 🚀 Pushed to [quintin-lee/MiniRTOS-](https://github.com/quintin-lee/MiniRTOS-) (2026-12-21)
-- 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-21)
-- 🚀 Pushed to [quintin-lee/cobalt](https://github.com/quintin-lee/cobalt) (2026-12-20)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -142,7 +140,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Code is like humor. When you have to explain it, it's bad. — Cory House
+> The only way to learn a new programming language is by writing programs in it. — Dennis Ritchie
 <!--✍️QUOTE-END-->
 </div>
 </details>
