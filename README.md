@@ -114,9 +114,8 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-23)
-- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-22)
-- 🚀 Pushed to [quintin-lee/MiniRTOS-](https://github.com/quintin-lee/MiniRTOS-) (2026-12-21)
+- 🚀 Pushed to [quintin-lee/egui](https://github.com/quintin-lee/egui) (2026-12-25)
+- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-25)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -140,7 +139,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> The only way to learn a new programming language is by writing programs in it. — Dennis Ritchie
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
 <!--✍️QUOTE-END-->
 </div>
 </details>
