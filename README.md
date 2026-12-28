@@ -114,7 +114,8 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-25)
+- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-27)
+- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-26)
 - 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-25)
 - 🚀 Pushed to [csilk-dev/csilk-ai](https://github.com/csilk-dev/csilk-ai) (2026-12-25)
 - 🚀 Pushed to [quintin-lee/egui](https://github.com/quintin-lee/egui) (2026-12-25)
@@ -141,7 +142,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Measuring programming progress by lines of code is like measuring aircraft building progress by weight. — Bill Gates
+> Talk is cheap. Show me the code. — Linus Torvalds
 <!--✍️QUOTE-END-->
 </div>
 </details>
