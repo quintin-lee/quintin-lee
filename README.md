@@ -114,8 +114,8 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-30)
 - 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-30)
-- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-29)
 - 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-27)
 <!--END_SECTION:activity-->
 
@@ -140,7 +140,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Code is like humor. When you have to explain it, it's bad. — Cory House
+> Debugging is twice as hard as writing the code in the first place. — Brian Kernighan
 <!--✍️QUOTE-END-->
 </div>
 </details>
