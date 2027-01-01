@@ -114,9 +114,8 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-30)
+- 🚀 Pushed to [quintin-lee/pico-agent](https://github.com/quintin-lee/pico-agent) (2026-12-31)
 - 🚀 Pushed to [quintin-lee/Minefolio](https://github.com/quintin-lee/Minefolio) (2026-12-30)
-- 🚀 Pushed to [quintin-lee/pulse](https://github.com/quintin-lee/pulse) (2026-12-27)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
@@ -140,7 +139,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Debugging is twice as hard as writing the code in the first place. — Brian Kernighan
+> Software is a great combination between artistry and engineering. — Bill Gates
 <!--✍️QUOTE-END-->
 </div>
 </details>
