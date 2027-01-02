@@ -139,7 +139,7 @@
   <br/>
   
   <!--✍️QUOTE-START-->
-> Software is a great combination between artistry and engineering. — Bill Gates
+> The best error message is the one that never shows up. — Thomas Fuchs
 <!--✍️QUOTE-END-->
 </div>
 </details>
